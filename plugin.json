@@ -1,0 +1,17 @@
+{
+  "name": "mkt-b2b-whitepaper-case-study",
+  "displayName": "Biên soạn Whitepaper và Case Study thuyết phục khách hàng B2B",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-b2b-whitepaper-case-study",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Biên soạn Whitepaper và Case Study thuyết phục khách hàng B2B - cấu trúc và biên soạn tài liệu chuyên sâu Whitepaper (báo cáo phân tích giải pháp/ngành) | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-b2b-whitepaper-case-study cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-b2b-whitepaper-case-study"
+  ]
+}
